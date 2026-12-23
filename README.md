@@ -23,7 +23,7 @@ Chicago 311 Service Requests, covering complaint types, geographic coordinates, 
 
 - The most common request types are Information Only Calls, Aircraft Noise Complaints, and Graffiti Removal
 - Requests cluster in specific ZIP codes (60612, 60666), reflecting neighborhood-level patterns
-- At a total epsilon of 1.0, the noisy counts keep the same ranking of request types and areas as the true counts
+- At a total epsilon of 1.0, the noisy counts keep the overall category and area patterns of the true counts
 - Lower epsilon values provide stronger privacy but degrade fine-grained geographic analysis
 
 ## Repository Structure
